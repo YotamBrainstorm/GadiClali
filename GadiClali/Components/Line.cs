@@ -168,6 +168,7 @@ public class Line
         else
         {
             return "f(x) = " + a + "x - " + Math.Abs(b);
+
         }
     }
     public Point[] Getpoints()
